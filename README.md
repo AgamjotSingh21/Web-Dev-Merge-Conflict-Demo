@@ -86,5 +86,5 @@ No server, network, or cloud interaction is involved.
 
 ## 📬 Author
 This project was created as part of a web development mini-project demonstrating UI/UX design and client-side application logic.
-This is a responsive student management dashboard designed for easy navigation and data visualization.
-Version: 1.0 | Initial dashboard release.
+This is a modern web dashboard built using HTML, CSS and JavaScript.
+
